@@ -6,7 +6,8 @@ import type { Circuit, DistributionData, Equipment } from '../types'
  * - 400 Hz: hoja «400Hz Power System», col. I = RESPETO (MSB-4SFS).
  * Fuente: 2600723_F110-…lista_circuitos_Rev.D_trabajo.xlsm
  */
-const RESPETO_ROWS: {
+/** Filas RESPETO (exportadas p. ej. para alias polo LOTO 36Q1→CCM-…-19). */
+export const RESPETO_ROWS: {
   excelRow: number
   circuitRef: string
   originId: string
